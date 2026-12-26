@@ -1,0 +1,49 @@
+{
+  "families": [
+    {
+      "id": "skywalker",
+      "name": "Skywalker Family",
+      "nodes": [
+        { "id": 11, "name": "Anakin Skywalker", "generation": 0 },
+        { "id": 35, "name": "Padmé Amidala",    "generation": 0 },
+        { "id": 1,  "name": "Luke Skywalker",   "generation": 1 },
+        { "id": 5,  "name": "Leia Organa",      "generation": 1 },
+        { "id": 14, "name": "Han Solo",         "generation": 1 }
+      ],
+      "partners": [
+        { "person1": 11, "person2": 35 },
+        { "person1": 5,  "person2": 14 }
+      ],
+      "parentChild": [
+        { "parent": 11, "child": 1 },
+        { "parent": 35, "child": 1 },
+        { "parent": 11, "child": 5 },
+        { "parent": 35, "child": 5 }
+      ]
+    },
+    {
+      "id": "fett",
+      "name": "Fett Family",
+      "nodes": [
+        { "id": 76, "name": "Jango Fett", "generation": 0 },
+        { "id": 22, "name": "Boba Fett",  "generation": 1 }
+      ],
+      "partners": [],
+      "parentChild": [
+        { "parent": 76, "child": 22 }
+      ]
+    },
+    {
+      "id": "palpatine",
+      "name": "Palpatine / Duku",
+      "nodes": [
+        { "id": 21, "name": "Palpatine",    "generation": 0 },
+        { "id": 67, "name": "Dooku",        "generation": 1 }
+      ],
+      "partners": [],
+      "parentChild": [
+        { "parent": 21, "child": 67 }
+      ]
+    }
+  ]
+}

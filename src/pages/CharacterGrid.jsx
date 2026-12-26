@@ -55,7 +55,7 @@ export default function CharacterGrid() {
   }
 
   return (
-    <div className="p-6">
+    <div className="p-6 pt-16">
       <h1 className="text-[#FFE81F] text-4xl font-bold text-center mb-8 tracking-wide">
         Star Wars Characters
       </h1>
